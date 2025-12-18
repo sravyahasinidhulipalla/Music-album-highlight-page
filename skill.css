@@ -1,0 +1,81 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #1a1658;
+}
+
+
+.top {
+    text-align: center;
+    background-color: #9e3074;
+    color: #959ded;
+    padding: 40px 35px;
+}
+
+.top h1 {
+    margin-bottom: 10px;
+}
+
+
+.album-container {
+    display: flex;               
+    gap: 20px;
+    padding: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+
+.album-info, .track-list {
+    background-color: #f8a6ea;
+    padding: 10px;
+    flex: 1;      
+                 
+    border-radius: 6px;
+    padding:100px;
+}
+
+.artist {
+    font-weight: bold;
+    margin: 10px 0;
+}
+.thumbnail-container {
+    display: flex;           
+    gap: 10px;
+
+}
+
+.thumbnail-container img {
+    width: 100px;             
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+.track-list ul {
+    padding-left: 20px;
+}
+
+.track-list li {
+    margin-bottom: 8px;
+}
+
+
+.bottom {
+    text-align: center;
+    padding: 35px;
+    background-color: #903679;
+    color: #1ec0f6;
+    flex:1;
+}
+
+
+@media (max-width: 768px) {
+    .album-container {
+        flex-direction: column;  
+    }
+}
